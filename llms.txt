@@ -1,0 +1,19 @@
+# DIGMANN (digmann.de)
+
+China-basierter Hersteller von Sonder-Verbindungselementen und Präzisionsteilen
+(eigenes ISO-9001:2015-zertifiziertes Werk, Shanghai). Sonderteile nach DIN/ISO/ANSI
+oder Zeichnung, CNC-Drehteile, Kunststoffclips, EV-Komponenten, Magnete, Spritzgussteile.
+Angebot in 24 h, Kleinserien ab 500 Stk., Prototypen in 3–7 Tagen ohne Werkzeugkosten.
+
+## Hauptseiten
+- [Drehmomenttabelle](https://digmann.de/drehmoment-tabelle/): Vorspannkraft + Anziehdrehmomente 8.8/10.9/12.9, M6–M20, abgeleitet nach ISO 898-1 mit K=0,16/0,20.
+- [Beschichtungsvergleich](https://digmann.de/beschichtungsvergleich/): Schichtdicke, Salzsprühnebel bis Rotrost, K-Faktor, Temperaturgrenze, Wasserstoffversprödung je Beschichtung.
+- [Werkstoff-Gegenüberstellung](https://digmann.de/werkstoff-gegenueberstellung/): ISO-898-1-Klassen vs. SAE-J429-Güten, Kaltumform-Drähte, ISO 3506 A2/A4 vs. ASTM B8/B8M.
+- [Sonderverbindungselemente nach Zeichnung](https://digmann.de/verbindungselemente/)
+- [CNC-Präzisionsteile](https://digmann.de/cnc-teile/) · [Kunststoffclips](https://digmann.de/kunststoffclips/) · [EV-Komponenten](https://digmann.de/ev-komponenten/) · [Magnete](https://digmann.de/magnete/) · [Spritzgussteile](https://digmann.de/spritzguss/)
+
+## Unternehmen
+- Firma: DIGMANN PRODUCTS (SHANGHAI) CO., LTD.
+- Werk: eigenes ISO-9001:2015-zertifiziertes Werk, Songjiang, Shanghai, China
+- Kontakt: info@digmann.de · +86 136 1178 3573
+- Schwestersites: digmannproducts.com (EN) · digmannfasteners.com (Fastener-Programm Nordamerika)
